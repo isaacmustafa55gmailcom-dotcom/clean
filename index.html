@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدير عملي - كلين HM</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- استدعاء أيقونات Font Awesome لتظهر نفس شكل الصورة وأفضل -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light-mode">
+
+    <!-- شريط الترحيب العلوي -->
+    <header class="app-header">
+        <div class="welcome-banner">
+            <div class="welcome-text">
+                <h1>مرحباً بك 👋</h1>
+                <p>مركز العمليات وإدارة يوم العمل في مكان واحد</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي (شبكة الأقسام المربعة مثل الصورة) -->
+    <main class="dashboard-grid">
+        <!-- 1. تجهيزات البيت -->
+        <a href="home_items.html" class="card green-card">
+            <div class="icon-box"><i class="fa-solid fa-house"></i></div>
+            <div class="card-info">
+                <h3>تجهيزات البيت</h3>
+                <p>قائمة الأشياء المطلوبة قبل التحرك</p>
+            </div>
+        </a>
+
+        <!-- 2. القبض والحضور -->
+        <a href="attendance.html" class="card blue-card">
+            <div class="icon-box"><i class="fa-solid fa-calendar-check"></i></div>
+            <div class="card-info">
+                <h3>القبض والحضور</h3>
+                <p>تسجيل ساعات العمل والحضور اليومية</p>
+            </div>
+        </a>
+
+        <!-- 3. تذكيرات العمل -->
+        <a href="notes.html" class="card orange-card">
+            <div class="icon-box"><i class="fa-solid fa-bell"></i></div>
+            <div class="card-info">
+                <h3>تذكيرات العمل</h3>
+                <p>مهام سريعة وطارئة أثناء الدوام</p>
+            </div>
+        </a>
+
+        <!-- 4. توزيعة العمل -->
+        <a href="tasks.html" class="card purple-card">
+            <div class="icon-box"><i class="fa-solid fa-list-check"></i></div>
+            <div class="card-info">
+                <h3>توزيعة العمل</h3>
+                <p>تنظيم المهام والمواعيد اليومية</p>
+            </div>
+        </a>
+
+        <!-- 5. أرشفة المواقف -->
+        <a href="archive.html" class="card red-card">
+            <div class="icon-box"><i class="fa-solid fa-book-open"></i></div>
+            <div class="card-info">
+                <h3>أرشفة المواقف</h3>
+                <p>تسجيل الأحداث والمواقف اليومية</p>
+            </div>
+        </a>
+
+        <!-- 6. الإعدادات -->
+        <a href="settings.html" class="card cyan-card">
+            <div class="icon-box"><i class="fa-solid fa-gear"></i></div>
+            <div class="card-info">
+                <h3>الإعدادات</h3>
+                <p>إدارة التطبيق والبيانات</p>
+            </div>
+        </a>
+    </main>
+
+    <!-- شريط التنقل السفلي (Bottom Navigation) -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="nav-item active">
+            <i class="fa-solid fa-house"></i>
+            <span>الرئيسية</span>
+        </a>
+        <a href="attendance.html" class="nav-item">
+            <i class="fa-solid fa-calendar"></i>
+            <span>الحضور</span>
+        </a>
+        <a href="home_items.html" class="nav-item">
+            <i class="fa-solid fa-list"></i>
+            <span>التجهيز</span>
+        </a>
+        <a href="tasks.html" class="nav-item">
+            <i class="fa-solid fa-tasks"></i>
+            <span>التوزيعة</span>
+        </a>
+        <a href="notes.html" class="nav-item">
+            <i class="fa-solid fa-book"></i>
+            <span>السجل</span>
+        </a>
+    </nav>
+
+</body>
+</html>

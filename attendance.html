@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>القبض والحضور - كلين HM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light-mode">
+    <header class="app-header">
+        <div class="welcome-banner" style="display: flex; align-items: center; justify-content: space-between;">
+            <h1>📅 القبض والحضور (كلين HM)</h1>
+            <a href="index.html" style="color: white; font-size: 1rem; background: rgba(255,255,255,0.2); padding: 6px 12px; border-radius: 8px;"><i class="fa-solid fa-house"></i> الرئيسية</a>
+        </div>
+    </header>
+    
+    <main style="padding: 15px; max-width: 650px; margin: 0 auto;">
+        <div style="background: white; padding: 15px; border-radius: 12px; margin-bottom: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+            <p><strong>الوردية:</strong> مسائية | <strong>الفترة:</strong> من 26 إلى 25</p>
+        </div>
+        
+        <div class="table-responsive" style="overflow-x: auto; background: white; border-radius: 12px; padding: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+            <table style="width: 100%; text-align: right; border-collapse: collapse; min-width: 500px;">
+                <thead>
+                    <tr style="border-bottom: 2px solid #eee; color: #555;">
+                        <th style="padding: 8px;">التاريخ</th>
+                        <th style="padding: 8px;">اليوم</th>
+                        <th style="padding: 8px;">حضور</th>
+                        <th style="padding: 8px;">انصراف</th>
+                        <th style="padding: 8px;">ملاحظة</th>
+                    </tr>
+                </thead>
+                <tbody id="attendanceTableBody"></tbody>
+            </table>
+        </div>
+        
+        <button onclick="saveAttendance()" style="width: 100%; margin-top: 20px; padding: 14px; background: #2563eb; color: white; border: none; border-radius: 12px; font-size: 1rem; font-weight: bold; cursor: pointer; box-shadow: 0 4px 12px rgba(37,99,235,0.3);">حفظ سجل الحضور والانصراف</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
